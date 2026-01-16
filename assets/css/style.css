@@ -1,0 +1,62 @@
+/* --- FILE: assets/css/style.css --- */
+
+/* 1. Font & Body */
+body { 
+    font-family: 'Poppins', sans-serif; 
+    background-color: #f8f9fa; 
+}
+
+/* 2. Hero Section (Background Utama) */
+.hero-section { 
+    /* Gunakan ../ untuk naik satu tingkat, lalu masuk ke folder img */
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../img/sport-bg.jpg');
+    
+    background-size: cover; 
+    background-position: center;
+    color: white; 
+    padding: 100px 0; 
+}
+
+/* 3. Card Produk */
+.card-product { 
+    transition: transform 0.3s; 
+    border: none; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.card-product:hover { 
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15); 
+}
+
+/* 4. Efek Tombol (GLOWING BUTTONS) */
+.btn {
+    transition: all 0.3s ease-in-out;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+/* Tombol Biru (Daftar) - Menyala Biru */
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 0 20px rgba(13, 110, 253, 0.7);
+}
+
+/* Tombol Kuning (Belanja / Logout) - Menyala Kuning */
+.btn-warning:hover {
+    background-color: #ffca2c;
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 193, 7, 0.8);
+    color: black !important;
+}
+
+/* Tombol Outline (Login/Detail) - Menyala Putih/Abu */
+.btn-outline-light:hover, .btn-outline-dark:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+}
+
+/* 5. Logo Navbar */
+.navbar-brand {
+    letter-spacing: 1px;
+}
